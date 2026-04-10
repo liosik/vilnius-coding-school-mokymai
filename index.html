@@ -2,95 +2,67 @@
 <html>
   <head>
     <title>Puslapio pavadinimas</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
-  <body>
+  <body class="demo-page" data-theme="learning">
+    <div class="page-content">
+    <h2 class="grid-demo-title">CSS Grid template-areas pavyzdys</h2>
+    <p class="grid-demo-subtitle">Header, Sidebar, Main ir Footer išdėstymas su pavadintomis sritimis.</p>
 
-    <h1>Tai yra antraštė</h1>
-   <table>
-     <tr>
-       <th style="color: red;">Vardas</th>
-       <th style="color: blue;">Pavardė</th>
-       <th colspan="4" style="color: green;">Adresas</th>
-     </tr>
-     <tr>
-       <th></th>
-       <th></th>
-       <th>Miestas</th>
-       <th>Gatvė</th>
-       <th>Namas</th>
-       <th>Butas</th>
-     </tr>
-     <tr>
-       <td>Jonas</td>
-       <td>Jonaitis</td>
-       <td>Kaunas</td>
-       <td>Gatve</td>
-       <td>11</td>
-       <td></td>
-     </tr>
-     <tr>
-       <td>Petras</td>
-       <td>Petraitis</td>
-       <td>Vilnius</td>
-       <td>gatve</td>
-       <td>12</td>
-       <td>14</td>
-     </tr>
-     <tr>
-       <td>Petras</td>
-       <td>Petraitis</td>
-       <td>Vilnius</td>
-       <td>gatve</td>
-       <td>12</td>
-       <td>15</td>
-     </tr>
-     <tr>
-       <td>Petras</td>
-       <td>Petraitis</td>
-       <td>Vilnius</td>
-       <td>gatve</td>
-       <td>12</td>
-       <td>14</td>
-     </tr>
-     <tr>
-       <td>Petras</td>
-       <td>Petraitis</td>
-       <td>Vilnius</td>
-       <td>gatve</td>
-       <td>12</td>
-       <td>14</td>
-     </tr>
-     <tr>
-       <td>Petras</td>
-       <td>Petraitis</td>
-       <td>Vilnius</td>
-       <td>gatve</td>
-       <td>12</td>
-       <td>14</td>
-     </tr>
-   </table> 
-<div>
-    <div>
-        <h1>Header</h1>
-        <a href="https://www.openai.com">Labas</a>
+    <div class="layout-demo-areas" data-demo="grid-areas">
+      <header class="demo-box demo-header hover-red-black">Header</header>
+      <aside class="demo-box demo-sidebar hover-red-black">Sidebar</aside>
+      <main class="demo-box demo-main hover-red-black">Main content</main>
+      <footer class="demo-box demo-footer hover-red-black">Footer</footer>
     </div>
-    <div>
-        <p>Main content</p>
+
+    <h2 class="flex-demo-title">Flexbox pavyzdžiai</h2>
+    <p class="flex-demo-subtitle">Pirmas konteineris rodo lygiavimą eilutėje, antras - elementų laužymą į kelias eilutes.</p>
+
+    <div class="flex-demo-row" data-demo="flex-row">
+      <div class="flex-item flex-item-1 hover-red-black">1</div>
+      <div class="flex-item flex-item-2 hover-red-black">2</div>
+      <div class="flex-item flex-item-3 hover-red-black">3</div>
+      <div class="flex-item flex-item-4 hover-red-black">4</div>
     </div>
-    <div>
-        <p>Footer</p>
+
+    <div class="flex-demo-wrap" data-demo="flex-wrap">
+      <div class="flex-item hover-red-black">A</div>
+      <div class="flex-item hover-red-black">B</div>
+      <div class="flex-item hover-red-black">C</div>
+      <div class="flex-item hover-red-black">D</div>
+      <div class="flex-item hover-red-black">E</div>
+      <div class="flex-item hover-red-black">F</div>
     </div>
-</div>
 
+    <p class="flex-demo-subtitle">`flex-direction` pavyzdys (column) ir elementų tvarka su `order`.</p>
+    <div class="flex-demo-direction" data-demo="flex-direction">
+      <div class="flex-item hover-red-black">Top</div>
+      <div class="flex-item hover-red-black">Middle</div>
+      <div class="flex-item hover-red-black">Bottom</div>
+    </div>
 
-    <p>As tiesiog teksto gabalas.</p><br/>
-    <b> Bold text</b><br>
-    <strong>Important text</strong><br>
-    <i>Italic text</i> <br>
-    <em> Emphasized text</em><br>
-    <mark> - Marked text</mark><br>
+    <p class="flex-demo-subtitle">`flex-grow`, `order` ir `align-self` kombinacija.</p>
+    <div class="flex-demo-advanced" data-demo="flex-advanced">
+      <div class="flex-item flex-order-3 hover-red-black">order 3</div>
+      <div class="flex-item flex-grow-2 hover-red-black">grow 2</div>
+      <div class="flex-item flex-align-self-end hover-red-black">align-self end</div>
+      <div class="flex-item flex-order-1 hover-red-black">order 1</div>
+    </div>
 
+    <p class="flex-demo-subtitle">`align-content` pavyzdys su keliomis eilutėmis.</p>
+    <div class="flex-demo-content" data-demo="flex-align-content">
+      <div class="flex-item hover-red-black">1</div>
+      <div class="flex-item hover-red-black">2</div>
+      <div class="flex-item hover-red-black">3</div>
+      <div class="flex-item hover-red-black">4</div>
+      <div class="flex-item hover-red-black">5</div>
+      <div class="flex-item hover-red-black">6</div>
+      <div class="flex-item hover-red-black">7</div>
+      <div class="flex-item hover-red-black">8</div>
+    </div>
+    </div>
 
-
+    <footer class="site-footer">Sticky footer (Flexbox)</footer>
   </body>
 </html>

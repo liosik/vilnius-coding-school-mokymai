@@ -1,0 +1,367 @@
+/* Tag selector: styles the whole page base look */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f7fb;
+  color: #1f2937;
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.page-content {
+  flex: 1;
+  padding: 16px;
+  overflow-y: scroll;
+}
+
+.site-footer {
+  padding: 14px 16px;
+  text-align: center;
+  background-color: #0f172a;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Attribute selector on body: applies only when data-theme="learning" is present */
+body[data-theme="learning"] {
+  border-top: 6px solid #fb7185;
+}
+
+/* Tag selector: colors all paragraph text */
+p:hover {
+  color: #d4f901;
+}
+
+/* Tag selector: adds background to all table header cells */
+th {
+  background-color: #e5e7eb;
+}
+
+/* Structural selector: first header cell in the first table row */
+table tr:first-child th:nth-child(1) {
+  color: #dc2626;
+}
+
+/* Structural selector: second header cell in the first table row */
+table tr:first-child th:nth-child(2) {
+  color: #2563eb;
+}
+
+/* Structural selector: third header cell in the first table row */
+table tr:first-child th:nth-child(3) {
+  color: #059669;
+}
+
+/* Tag selector: styles all h1 headings */
+h1 {
+  color: #7c3aed;
+}
+
+/* ID selector: targets only the element with id="main-title" */
+#main-title {
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Class selector: styles all labels with class="label-main" */
+.label-main {
+  color: #0369a1;
+  font-weight: 600;
+}
+
+/* Class selector: shared button base styles */
+.btn {
+  border: 0;
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin-top: 8px;
+  cursor: pointer;
+}
+
+/* Class selector: specific style for alert button variant */
+.btn-alert {
+  background-color: #f97316;
+  color: #ffffff;
+}
+
+/* ID selector: extra effect for the single hello button */
+#hello-btn {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Attribute selector: targets only number inputs */
+input[type="number"] {
+  border: 2px solid #0ea5e9;
+}
+
+/* Attribute selector: targets textarea with name="message" */
+textarea[name="message"] {
+  border: 2px solid #22c55e;
+}
+
+/* Attribute selector: targets select element with data-level="2" */
+select[data-level="2"] {
+  background-color: #fef3c7;
+}
+
+/* Attribute selector: styles links that have a title attribute */
+a[title] {
+  text-decoration: underline wavy;
+}
+
+/* Generic data-attribute selector for the hero demo element */
+[data-demo="hero"] {
+  background-color: #ede9fe;
+  padding: 6px;
+}
+
+/* Descendant selector: .card elements inside .card-group */
+.card-group .card {
+  background-color: #ffffff;
+  border-left: 4px solid #06b6d4;
+  margin: 8px 0;
+  padding: 10px;
+}
+
+/* Attribute selector: special override for card with data-card="2" */
+[data-card="2"] {
+  border-left-color: #84cc16;
+}
+
+/* Tag selector: default color for all anchor links */
+a {
+  color: #0f766e;
+}
+
+/* Class selector: heading style for CSS Grid classroom demo */
+.grid-demo-title {
+  margin-top: 24px;
+  margin-bottom: 6px;
+  color: #0f172a;
+}
+
+/* Class selector: subtitle text under the demo heading */
+.grid-demo-subtitle {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: #475569;
+}
+
+/* Class selector: heading style for Flexbox classroom demo */
+.flex-demo-title {
+  margin-top: 24px;
+  margin-bottom: 6px;
+  color: #0f172a;
+}
+
+/* Class selector: subtitle text under the Flexbox heading */
+.flex-demo-subtitle {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: #475569;
+}
+
+/* Class selector: grid container using named template areas */
+.layout-demo-areas {
+  display: grid;
+  gap: 10px;
+  padding: 10px;
+  max-width: 820px;
+  background-color: #e2e8f0;
+
+  /* Three-column layout: sidebar + two content columns */
+  grid-template-columns: 180px 1fr 1fr;
+
+  /* Three rows: top header, content row, bottom footer */
+  grid-template-rows: 70px 1fr 64px;
+
+  /* Visual map of named areas in the grid */
+  grid-template-areas:
+    "header header header"
+    "sidebar main main"
+    "footer footer footer";
+}
+
+/* Class selector: base styles shared by each grid area box */
+.demo-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  color: #ffffff;
+  font-weight: 700;
+  min-height: 60px;
+}
+
+/* Class selector: hover effect for demo elements (red bg and black text) */
+.hover-red-black:hover {
+  background-color: #ef4444;
+  color: #000000;
+}
+
+/* Class selector: assigns this element to the "header" named area */
+.demo-header {
+  grid-area: header;
+  background-color: #2563eb;
+}
+
+/* Class selector: assigns this element to the "sidebar" named area */
+.demo-sidebar {
+  grid-area: sidebar;
+  background-color: #0ea5e9;
+}
+
+/* Class selector: assigns this element to the "main" named area */
+.demo-main {
+  grid-area: main;
+  background-color: #14b8a6;
+}
+
+/* Class selector: assigns this element to the "footer" named area */
+.demo-footer {
+  grid-area: footer;
+  background-color: #6366f1;
+}
+
+/* Class selector: flex row demo for justify-content and align-items */
+.flex-demo-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  min-height: 90px;
+  max-width: 820px;
+  padding: 10px;
+  margin-bottom: 12px;
+  background-color: #df3a3a;
+}
+
+/* Class selector: flex wrap demo to show multiple rows */
+.flex-demo-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 10px;
+  max-width: 820px;
+  padding: 10px;
+  background-color: #dbeafe;
+}
+
+/* Class selector: column direction demo */
+.flex-demo-direction {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 260px;
+  padding: 10px;
+  margin-bottom: 12px;
+  background-color: #e0f2fe;
+}
+
+/* Class selector: advanced flex properties demo in one row */
+.flex-demo-advanced {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  max-width: 820px;
+  min-height: 120px;
+  padding: 10px;
+  margin-bottom: 12px;
+  background-color: #d1fae5;
+}
+
+/* Class selector: align-content demo with wrapped rows */
+.flex-demo-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: space-between;
+  justify-content: center;
+  gap: 10px;
+  max-width: 520px;
+  min-height: 220px;
+  padding: 10px;
+  background-color: #fee2e2;
+}
+
+/* Class selector: shared box style for flex examples */
+.flex-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 70px;
+  min-height: 60px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight: 700;
+  color: #ffffff;
+  background-color: #0f766e;
+}
+
+.flex-item-1 {
+  background-color: #2200ff;
+  flex-shrink: 1;
+}
+
+.flex-item-2 {
+  background-color: #00ff11;
+  flex-shrink: 1;
+}
+
+.flex-item-3 {
+  background-color: #ff00c8;
+  flex-shrink: 1;
+}
+
+.flex-item-4 {
+  background-color: #fb8e00;
+  flex-shrink: 1;
+}
+
+/* Class selector: utility class for custom visual order */
+.flex-order-1 {
+  order: 1;
+}
+
+/* Class selector: utility class for custom visual order */
+.flex-order-3 {
+  order: 3;
+}
+
+/* Class selector: utility class to grow more than siblings */
+.flex-grow-2 {
+  flex-grow: 2;
+}
+
+/* Class selector: utility class for per-item cross-axis alignment */
+.flex-align-self-end {
+  align-self: flex-end;
+}
+
+aside, main {
+  display: inline;
+}
+
+/* Media query: stacks areas vertically on smaller screens */
+@media (max-width: 700px) {
+  .layout-demo-areas {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas:xr
+      "header"
+      "sidebar"xrr
+      "main"
+      "footer";
+  }
+
+  .flex-demo-direction {
+    flex-direction: column-reverse;
+    max-width: 100%;
+  }
+x
+  .flex-item {
+    flex: 1 1 44%;
+  }
+}
